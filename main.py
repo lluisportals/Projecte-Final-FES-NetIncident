@@ -7,29 +7,29 @@ def main():
     while True:   ##permet que el menu es repeteixi fins que l'usuari decideixi sortir
 
         print("\n--- MENU PRINCIPAL ---")
-        print("1. Consultar estadistiques generals")
-        print("2. Detectar problemes recurrents")
-        print("3. Consultar equips amb mes incidencies")
-        print("4. Consultar equips prioritaris")
-        print("5. Exportar informe")
+        print("1. Importar incidències des d'un fitxer CSV")
+        print("2. Consultar estadístiques generals")
+        print("3. Detectar incidències recurrents")
+        print("4. Consultar la classificació de prioritats")
+        print("5. Generar informe")
         print("0. Sortir")
 
         opcio = input("\nSelecciona una opcio: ")
 
         if opcio == "1":
-            print("Has seleccionat les estadistiques generals.")
+            print("Has seleccionat importar incidències des d'un fitxer CSV.")
 
         elif opcio == "2":
-            print("Has seleccionat els problemes recurrents.")
+            print("Has seleccionat les estadístiques generals.")
 
         elif opcio == "3":
-            print("Has seleccionat els equips amb mes incidencies.")
+            print("Has seleccionat les incidències recurrents.")
 
         elif opcio == "4":
-            print("Has seleccionat els equips prioritaris.")
+            print("Has seleccionat la classificació de prioritats.")
 
         elif opcio == "5":
-            print("Has seleccionat exportar l'informe.")
+            print("Has seleccionat generar l'informe.")
 
         elif opcio == "0":
             print("Sortint del programa...")
