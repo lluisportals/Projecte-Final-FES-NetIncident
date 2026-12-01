@@ -1,8 +1,8 @@
 def main():
 
-    print("====================================")
-    print("   GESTOR D'INCIDENCIES INFORMÀTIQUES")
-    print("====================================")
+    print("=================================================")
+    print(" NETINCIDENT - GESTOR D'INCIDENCIES INFORMÀTIQUES")
+    print("=================================================")
 
     while True:   ##permet que el menu es repeteixi fins que l'usuari decideixi sortir
 
@@ -14,7 +14,7 @@ def main():
         print("5. Generar informe")
         print("0. Sortir")
 
-        opcio = input("\nSelecciona una opcio: ")
+        opcio = input("\nSelecciona una opció: ")
 
         if opcio == "1":
             print("Has seleccionat importar incidències des d'un fitxer CSV.")
