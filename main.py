@@ -18,6 +18,8 @@ def main():
 
         if opcio == "1":
             print("Has seleccionat importar incidències des d'un fitxer CSV.")
+              fitxer = input("Ruta del fitxer CSV: ")
+              incidencies = llegir_incidencies(fitxer)
 
         elif opcio == "2":
             print("Has seleccionat les estadístiques generals.")

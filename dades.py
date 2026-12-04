@@ -3,12 +3,13 @@ import csv
 from datetime import datetime, date
 from incidencia import Incidencia, PUNTS_GRAVETAT
 
-COLUMNES = 
-TIPUS_VALIDS =
-ESTATS_VALIDS =
+COLUMNES = ["id", "data", "equip", "tipus", "gravetat", "durada", "estat"]
+TIPUS_VALIDS = ["Desconnexió", "Lentitud", "Pèrdua de paquets", "Caiguda de servei", "Error de configuració"]
+ESTATS_VALIDS = ["resolta", "pendent", "en curs"]
 
 def validar_fila(fila):
+    errors = []
 
-
-def llegir_incidencies():
+def llegir_incidencies(fitxer):
+  
     
