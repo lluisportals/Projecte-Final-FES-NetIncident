@@ -106,5 +106,5 @@ Això mostra per pantalla un diccionari amb el total d'incidències, el recompte
 | Generació d'informes (`informes.py`)          | ⏳ Pendent        |
 
 ## Autoria
-Projecte desenvolupat per Elga González, Anna Hoya i Lluís Portals
+Projecte desenvolupat per Elga González, Anna Hoya i Lluís Portals.
 
