@@ -1,0 +1,116 @@
+INFORME NETINCIDENT
+===================
+Data de referència: 2026-12-17
+
+ESTADÍSTIQUES GENERALS
+Total d'incidències: 320
+Durada mitjana: 129.06988847583656 min
+
+INCIDÈNCIES PER TIPUS
+Caiguda de servei: 63
+Lentitud: 66
+Desconnexió: 73
+Error de configuració: 58
+Pèrdua de paquets: 60
+
+INCIDÈNCIES PER EQUIP
+Firewall_04: 1
+Switch_05: 2
+Servidor_03: 35
+AP_05: 25
+Switch_02: 27
+AP_01: 4
+Firewall_02: 2
+Switch_13: 6
+Router_01: 25
+AP_08: 4
+Switch_07: 5
+AP_04: 3
+Servidor_06: 5
+Router_07: 2
+Router_05: 3
+Firewall_01: 30
+Router_02: 3
+Balancejador_03: 6
+Servidor_01: 4
+Switch_11: 8
+Switch_12: 5
+Router_03: 4
+AP_06: 1
+Switch_10: 3
+Servidor_04: 3
+Router_09: 5
+Firewall_03: 6
+Balancejador_02: 3
+AP_11: 4
+Servidor_02: 2
+Router_10: 3
+AP_07: 2
+Balancejador_01: 4
+Servidor_05: 2
+AP_09: 2
+Switch_09: 20
+Switch_08: 5
+AP_03: 3
+Router_08: 3
+Switch_01: 2
+Firewall_05: 5
+AP_10: 4
+AP_02: 4
+Servidor_07: 3
+Router_06: 4
+Switch_14: 3
+Servidor_08: 3
+Switch_04: 1
+AP_12: 1
+Router_04: 3
+Switch_03: 3
+Switch_06: 3
+Switch_15: 1
+
+RECURRENCIES (últims 30 dies, llindar 3)
+Switch_02: 6
+AP_05: 4
+Servidor_03: 7
+Router_01: 3
+Firewall_01: 10
+
+PRIORITATS (últims 30 dies)
+Firewall_01: 18 punts
+Servidor_03: 13 punts
+Switch_02: 9 punts
+AP_05: 8 punts
+Servidor_07: 5 punts
+Balancejador_01: 4 punts
+Switch_09: 4 punts
+Switch_06: 4 punts
+Firewall_05: 3 punts
+AP_11: 3 punts
+Switch_15: 3 punts
+Router_01: 3 punts
+Router_03: 3 punts
+Servidor_08: 3 punts
+AP_02: 3 punts
+Switch_07: 3 punts
+Router_09: 3 punts
+AP_07: 2 punts
+Firewall_02: 2 punts
+Router_04: 2 punts
+Router_10: 2 punts
+Firewall_03: 2 punts
+AP_09: 2 punts
+Switch_03: 2 punts
+Switch_08: 2 punts
+Router_08: 1 punts
+Switch_13: 1 punts
+Switch_10: 1 punts
+Servidor_04: 1 punts
+Switch_05: 1 punts
+AP_03: 1 punts
+AP_10: 1 punts
+Switch_12: 1 punts
+Switch_14: 1 punts
+Switch_11: 1 punts
+Switch_01: 1 punts
+AP_04: 1 punts
+Router_06: 1 punts
