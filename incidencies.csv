@@ -1,0 +1,321 @@
+id,data,equip,tipus,gravetat,durada,estat
+INC001,2026-09-01,Firewall_04,Caiguda de servei,baixa,,pendent
+INC002,2026-09-01,Switch_05,Lentitud,mitjana,157.7,resolta
+INC003,2026-09-01,Servidor_03,Desconnexió,mitjana,186.8,resolta
+INC004,2026-09-01,AP_05,Error de configuració,mitjana,131.1,resolta
+INC005,2026-09-01,Switch_02,Lentitud,mitjana,86.4,resolta
+INC006,2026-09-01,AP_01,Lentitud,mitjana,160.3,resolta
+INC007,2026-09-02,Firewall_02,Caiguda de servei,mitjana,218.3,resolta
+INC008,2026-09-03,Switch_13,Desconnexió,alta,283.6,resolta
+INC009,2026-09-04,Router_01,Caiguda de servei,mitjana,118.8,resolta
+INC010,2026-09-05,Servidor_03,Desconnexió,mitjana,124.7,resolta
+INC011,2026-09-06,AP_05,Error de configuració,baixa,,pendent
+INC012,2026-09-06,Servidor_03,Lentitud,mitjana,99.0,resolta
+INC013,2026-09-06,AP_08,Lentitud,mitjana,208.6,resolta
+INC014,2026-09-06,Switch_07,Caiguda de servei,mitjana,105.3,resolta
+INC015,2026-09-07,AP_04,Error de configuració,alta,,en curs
+INC016,2026-09-07,Switch_02,Error de configuració,mitjana,206.5,resolta
+INC017,2026-09-09,Router_01,Lentitud,mitjana,,en curs
+INC018,2026-09-09,Servidor_03,Pèrdua de paquets,baixa,54.4,resolta
+INC019,2026-09-10,Servidor_06,Lentitud,mitjana,143.6,resolta
+INC020,2026-09-10,AP_05,Pèrdua de paquets,mitjana,158.9,resolta
+INC021,2026-09-10,Router_07,Lentitud,alta,442.2,resolta
+INC022,2026-09-10,Servidor_03,Pèrdua de paquets,mitjana,83.6,resolta
+INC023,2026-09-10,Router_05,Pèrdua de paquets,mitjana,162.6,resolta
+INC024,2026-09-11,Firewall_01,Error de configuració,alta,135.0,resolta
+INC025,2026-09-11,Router_02,Caiguda de servei,alta,,en curs
+INC026,2026-09-11,Servidor_03,Desconnexió,mitjana,75.9,resolta
+INC027,2026-09-11,Router_07,Lentitud,baixa,28.7,resolta
+INC028,2026-09-11,Balancejador_03,Desconnexió,mitjana,146.2,resolta
+INC029,2026-09-11,Servidor_03,Lentitud,baixa,64.6,resolta
+INC030,2026-09-11,AP_08,Pèrdua de paquets,mitjana,192.1,resolta
+INC031,2026-09-11,AP_05,Desconnexió,mitjana,,en curs
+INC032,2026-09-12,Servidor_01,Lentitud,mitjana,68.8,resolta
+INC033,2026-09-12,Servidor_03,Desconnexió,mitjana,102.7,resolta
+INC034,2026-09-12,Switch_11,Desconnexió,baixa,52.9,resolta
+INC035,2026-09-12,AP_01,Error de configuració,baixa,86.4,resolta
+INC036,2026-09-12,Servidor_06,Lentitud,alta,422.9,resolta
+INC037,2026-09-13,Router_01,Lentitud,mitjana,98.1,resolta
+INC038,2026-09-13,Switch_12,Pèrdua de paquets,alta,370.5,resolta
+INC039,2026-09-13,Router_01,Caiguda de servei,alta,435.4,resolta
+INC040,2026-09-14,Router_02,Desconnexió,baixa,32.6,resolta
+INC041,2026-09-14,Servidor_03,Pèrdua de paquets,alta,137.6,resolta
+INC042,2026-09-14,Switch_02,Lentitud,mitjana,65.8,resolta
+INC043,2026-09-14,AP_05,Pèrdua de paquets,alta,107.2,resolta
+INC044,2026-09-14,AP_05,Caiguda de servei,baixa,55.8,resolta
+INC045,2026-09-15,Firewall_01,Lentitud,mitjana,101.9,resolta
+INC046,2026-09-15,Router_03,Error de configuració,baixa,64.3,resolta
+INC047,2026-09-16,Servidor_06,Error de configuració,baixa,60.3,resolta
+INC048,2026-09-16,Switch_13,Caiguda de servei,mitjana,,en curs
+INC049,2026-09-16,AP_05,Pèrdua de paquets,baixa,71.5,resolta
+INC050,2026-09-16,Router_01,Caiguda de servei,baixa,66.9,resolta
+INC051,2026-09-17,Firewall_01,Lentitud,baixa,22.3,resolta
+INC052,2026-09-17,AP_06,Error de configuració,baixa,47.0,resolta
+INC053,2026-09-17,Firewall_01,Error de configuració,alta,321.3,resolta
+INC054,2026-09-18,Router_01,Caiguda de servei,mitjana,167.6,resolta
+INC055,2026-09-19,Switch_10,Desconnexió,baixa,74.1,resolta
+INC056,2026-09-19,Router_01,Lentitud,mitjana,190.7,resolta
+INC057,2026-09-19,Servidor_04,Pèrdua de paquets,alta,212.9,resolta
+INC058,2026-09-20,Switch_02,Error de configuració,baixa,65.6,resolta
+INC059,2026-09-20,Servidor_03,Desconnexió,alta,426.2,resolta
+INC060,2026-09-20,Router_01,Desconnexió,mitjana,174.0,resolta
+INC061,2026-09-20,Router_09,Error de configuració,alta,230.7,resolta
+INC062,2026-09-21,AP_05,Pèrdua de paquets,baixa,71.6,resolta
+INC063,2026-09-21,Servidor_01,Error de configuració,baixa,62.0,resolta
+INC064,2026-09-21,AP_05,Lentitud,mitjana,53.7,resolta
+INC065,2026-09-21,Switch_07,Lentitud,baixa,,pendent
+INC066,2026-09-21,Servidor_01,Error de configuració,mitjana,61.1,resolta
+INC067,2026-09-22,Switch_02,Error de configuració,mitjana,135.2,resolta
+INC068,2026-09-23,Firewall_03,Pèrdua de paquets,baixa,39.0,resolta
+INC069,2026-09-23,Servidor_03,Caiguda de servei,alta,437.3,resolta
+INC070,2026-09-24,Switch_02,Caiguda de servei,baixa,71.3,resolta
+INC071,2026-09-24,Balancejador_03,Caiguda de servei,mitjana,47.8,resolta
+INC072,2026-09-24,Firewall_01,Caiguda de servei,baixa,32.8,resolta
+INC073,2026-09-24,Firewall_01,Pèrdua de paquets,baixa,35.1,resolta
+INC074,2026-09-25,Switch_02,Caiguda de servei,baixa,,pendent
+INC075,2026-09-25,Balancejador_02,Lentitud,mitjana,181.2,resolta
+INC076,2026-09-26,Servidor_01,Caiguda de servei,baixa,80.0,resolta
+INC077,2026-09-26,Switch_10,Error de configuració,baixa,32.7,resolta
+INC078,2026-09-26,AP_11,Lentitud,mitjana,138.0,resolta
+INC079,2026-09-27,AP_05,Pèrdua de paquets,baixa,64.4,resolta
+INC080,2026-09-29,Router_01,Lentitud,baixa,17.4,resolta
+INC081,2026-09-29,Balancejador_03,Desconnexió,mitjana,192.3,resolta
+INC082,2026-09-29,Servidor_03,Pèrdua de paquets,alta,357.4,resolta
+INC083,2026-09-29,Router_01,Desconnexió,alta,368.6,resolta
+INC084,2026-09-30,Firewall_01,Desconnexió,mitjana,166.8,resolta
+INC085,2026-09-30,Servidor_03,Caiguda de servei,baixa,40.5,resolta
+INC086,2026-09-30,Servidor_02,Pèrdua de paquets,mitjana,208.1,resolta
+INC087,2026-09-30,Firewall_03,Desconnexió,baixa,29.9,resolta
+INC088,2026-10-01,Servidor_03,Lentitud,alta,347.3,resolta
+INC089,2026-10-01,AP_05,Caiguda de servei,mitjana,122.8,resolta
+INC090,2026-10-01,Router_10,Desconnexió,baixa,65.8,resolta
+INC091,2026-10-02,Servidor_03,Pèrdua de paquets,mitjana,152.2,resolta
+INC092,2026-10-02,Switch_02,Desconnexió,mitjana,122.3,resolta
+INC093,2026-10-02,AP_07,Error de configuració,mitjana,35.6,resolta
+INC094,2026-10-03,Balancejador_01,Desconnexió,mitjana,202.5,resolta
+INC095,2026-10-03,Servidor_06,Caiguda de servei,baixa,50.4,resolta
+INC096,2026-10-03,Switch_13,Desconnexió,alta,172.2,resolta
+INC097,2026-10-04,Servidor_05,Caiguda de servei,baixa,69.0,resolta
+INC098,2026-10-04,Firewall_01,Pèrdua de paquets,alta,96.0,resolta
+INC099,2026-10-04,Router_09,Caiguda de servei,mitjana,31.9,resolta
+INC100,2026-10-05,Router_09,Desconnexió,baixa,48.7,resolta
+INC101,2026-10-05,Switch_11,Desconnexió,baixa,74.3,resolta
+INC102,2026-10-05,Switch_12,Caiguda de servei,mitjana,83.3,resolta
+INC103,2026-10-06,Switch_11,Pèrdua de paquets,baixa,81.7,resolta
+INC104,2026-10-06,Router_01,Pèrdua de paquets,baixa,30.4,resolta
+INC105,2026-10-06,Router_05,Pèrdua de paquets,mitjana,155.0,resolta
+INC106,2026-10-07,Switch_11,Caiguda de servei,mitjana,213.8,resolta
+INC107,2026-10-07,Switch_11,Caiguda de servei,baixa,,en curs
+INC108,2026-10-07,Balancejador_03,Desconnexió,mitjana,153.6,resolta
+INC109,2026-10-07,AP_09,Lentitud,mitjana,154.1,resolta
+INC110,2026-10-07,Switch_09,Pèrdua de paquets,mitjana,153.0,resolta
+INC111,2026-10-07,Switch_09,Desconnexió,alta,108.5,resolta
+INC112,2026-10-07,Servidor_03,Pèrdua de paquets,baixa,,en curs
+INC113,2026-10-08,AP_05,Lentitud,mitjana,50.0,resolta
+INC114,2026-10-08,Switch_09,Caiguda de servei,baixa,56.1,resolta
+INC115,2026-10-08,Switch_08,Caiguda de servei,baixa,54.1,resolta
+INC116,2026-10-08,Switch_02,Lentitud,alta,180.9,resolta
+INC117,2026-10-09,Switch_13,Desconnexió,baixa,55.9,resolta
+INC118,2026-10-09,AP_01,Error de configuració,baixa,35.4,resolta
+INC119,2026-10-09,Router_01,Error de configuració,baixa,16.3,resolta
+INC120,2026-10-09,Servidor_03,Caiguda de servei,baixa,59.6,resolta
+INC121,2026-10-09,AP_03,Caiguda de servei,mitjana,88.9,resolta
+INC122,2026-10-10,AP_05,Pèrdua de paquets,mitjana,113.0,resolta
+INC123,2026-10-11,Switch_02,Desconnexió,alta,260.7,resolta
+INC124,2026-10-11,AP_05,Pèrdua de paquets,alta,245.0,resolta
+INC125,2026-10-11,Router_08,Desconnexió,mitjana,185.3,resolta
+INC126,2026-10-11,AP_05,Desconnexió,mitjana,88.5,resolta
+INC127,2026-10-12,Switch_01,Lentitud,baixa,33.8,resolta
+INC128,2026-10-12,Firewall_05,Desconnexió,baixa,,en curs
+INC129,2026-10-13,AP_10,Caiguda de servei,alta,376.2,resolta
+INC130,2026-10-13,AP_02,Desconnexió,mitjana,90.3,resolta
+INC131,2026-10-13,Firewall_01,Error de configuració,baixa,,pendent
+INC132,2026-10-13,Servidor_03,Error de configuració,baixa,68.1,resolta
+INC133,2026-10-13,Router_01,Desconnexió,mitjana,79.1,resolta
+INC134,2026-10-14,Router_08,Pèrdua de paquets,mitjana,140.7,resolta
+INC135,2026-10-14,Balancejador_02,Desconnexió,mitjana,78.3,resolta
+INC136,2026-10-14,Servidor_07,Caiguda de servei,baixa,,en curs
+INC137,2026-10-14,Servidor_03,Error de configuració,baixa,18.3,resolta
+INC138,2026-10-15,Switch_02,Desconnexió,mitjana,177.1,resolta
+INC139,2026-10-15,Switch_09,Pèrdua de paquets,mitjana,94.3,resolta
+INC140,2026-10-15,Router_01,Lentitud,mitjana,57.7,resolta
+INC141,2026-10-15,Router_06,Error de configuració,mitjana,218.4,resolta
+INC142,2026-10-16,Router_01,Pèrdua de paquets,baixa,78.1,resolta
+INC143,2026-10-16,AP_11,Lentitud,mitjana,81.7,resolta
+INC144,2026-10-17,Firewall_01,Pèrdua de paquets,alta,381.6,resolta
+INC145,2026-10-17,Router_03,Pèrdua de paquets,mitjana,,en curs
+INC146,2026-10-17,Firewall_01,Desconnexió,mitjana,149.9,resolta
+INC147,2026-10-17,Switch_09,Error de configuració,baixa,47.1,resolta
+INC148,2026-10-18,Switch_09,Pèrdua de paquets,mitjana,43.9,resolta
+INC149,2026-10-18,AP_08,Error de configuració,alta,,pendent
+INC150,2026-10-18,Servidor_03,Desconnexió,mitjana,,en curs
+INC151,2026-10-18,Firewall_01,Desconnexió,mitjana,54.3,resolta
+INC152,2026-10-18,Switch_02,Desconnexió,baixa,30.8,resolta
+INC153,2026-10-18,Switch_11,Caiguda de servei,mitjana,105.4,resolta
+INC154,2026-10-18,Switch_09,Desconnexió,mitjana,107.6,resolta
+INC155,2026-10-18,Switch_14,Error de configuració,baixa,17.1,resolta
+INC156,2026-10-19,AP_05,Lentitud,mitjana,136.8,resolta
+INC157,2026-10-19,Switch_09,Lentitud,baixa,60.9,resolta
+INC158,2026-10-20,Servidor_03,Error de configuració,alta,403.5,resolta
+INC159,2026-10-20,Servidor_03,Desconnexió,baixa,56.8,resolta
+INC160,2026-10-21,Servidor_03,Pèrdua de paquets,baixa,18.0,resolta
+INC161,2026-10-21,Balancejador_02,Error de configuració,mitjana,156.1,resolta
+INC162,2026-10-21,Balancejador_03,Caiguda de servei,mitjana,190.6,resolta
+INC163,2026-10-22,Servidor_03,Lentitud,baixa,,en curs
+INC164,2026-10-23,Switch_02,Desconnexió,mitjana,110.2,resolta
+INC165,2026-10-23,Switch_07,Pèrdua de paquets,mitjana,159.7,resolta
+INC166,2026-10-23,Switch_09,Caiguda de servei,baixa,36.4,resolta
+INC167,2026-10-23,Switch_09,Caiguda de servei,alta,437.7,resolta
+INC168,2026-10-23,Switch_09,Lentitud,alta,353.4,resolta
+INC169,2026-10-24,Switch_02,Error de configuració,baixa,71.2,resolta
+INC170,2026-10-24,AP_05,Error de configuració,mitjana,,pendent
+INC171,2026-10-24,Switch_09,Error de configuració,mitjana,192.4,resolta
+INC172,2026-10-24,Firewall_01,Error de configuració,mitjana,125.2,resolta
+INC173,2026-10-24,Switch_02,Desconnexió,mitjana,40.2,resolta
+INC174,2026-10-24,Switch_09,Error de configuració,baixa,68.6,resolta
+INC175,2026-10-24,Router_01,Error de configuració,baixa,18.4,resolta
+INC176,2026-10-25,Servidor_02,Desconnexió,baixa,61.7,resolta
+INC177,2026-10-25,Router_06,Caiguda de servei,baixa,37.5,resolta
+INC178,2026-10-26,Firewall_01,Desconnexió,alta,178.6,resolta
+INC179,2026-10-27,Balancejador_03,Error de configuració,mitjana,102.7,resolta
+INC180,2026-10-27,Switch_13,Pèrdua de paquets,mitjana,111.6,resolta
+INC181,2026-10-27,Switch_09,Caiguda de servei,baixa,36.4,resolta
+INC182,2026-10-28,AP_01,Desconnexió,baixa,23.7,resolta
+INC183,2026-10-28,Firewall_05,Caiguda de servei,baixa,46.9,resolta
+INC184,2026-10-29,Router_01,Pèrdua de paquets,alta,258.0,resolta
+INC185,2026-10-29,Switch_08,Caiguda de servei,baixa,,en curs
+INC186,2026-10-29,Router_01,Lentitud,mitjana,60.1,resolta
+INC187,2026-10-29,Switch_09,Pèrdua de paquets,mitjana,213.4,resolta
+INC188,2026-10-29,Router_02,Lentitud,mitjana,34.2,resolta
+INC189,2026-10-29,Servidor_08,Lentitud,mitjana,84.9,resolta
+INC190,2026-10-30,Switch_02,Desconnexió,mitjana,137.3,resolta
+INC191,2026-10-30,Switch_11,Lentitud,mitjana,217.2,resolta
+INC192,2026-10-31,Switch_04,Lentitud,baixa,79.0,resolta
+INC193,2026-10-31,Switch_02,Error de configuració,baixa,58.8,resolta
+INC194,2026-10-31,AP_10,Pèrdua de paquets,baixa,62.7,resolta
+INC195,2026-11-01,Servidor_08,Pèrdua de paquets,mitjana,52.5,resolta
+INC196,2026-11-01,Servidor_03,Caiguda de servei,mitjana,207.4,resolta
+INC197,2026-11-01,AP_03,Lentitud,baixa,47.7,resolta
+INC198,2026-11-01,Switch_02,Caiguda de servei,baixa,16.7,resolta
+INC199,2026-11-02,Firewall_01,Pèrdua de paquets,baixa,58.7,resolta
+INC200,2026-11-03,Servidor_05,Pèrdua de paquets,mitjana,192.8,resolta
+INC201,2026-11-04,Servidor_04,Error de configuració,baixa,,en curs
+INC202,2026-11-04,Firewall_01,Caiguda de servei,baixa,45.7,resolta
+INC203,2026-11-04,Firewall_05,Desconnexió,mitjana,157.7,resolta
+INC204,2026-11-04,Firewall_01,Pèrdua de paquets,baixa,15.3,resolta
+INC205,2026-11-04,Firewall_01,Caiguda de servei,alta,210.9,resolta
+INC206,2026-11-05,Firewall_01,Desconnexió,alta,122.4,resolta
+INC207,2026-11-05,Switch_09,Pèrdua de paquets,baixa,,en curs
+INC208,2026-11-05,AP_12,Lentitud,alta,297.0,resolta
+INC209,2026-11-05,Switch_14,Pèrdua de paquets,mitjana,106.7,resolta
+INC210,2026-11-06,Switch_12,Lentitud,baixa,57.9,resolta
+INC211,2026-11-07,Router_01,Pèrdua de paquets,alta,292.9,resolta
+INC212,2026-11-07,Balancejador_01,Desconnexió,alta,366.7,resolta
+INC213,2026-11-08,AP_08,Lentitud,mitjana,,pendent
+INC214,2026-11-08,Switch_08,Desconnexió,baixa,,en curs
+INC215,2026-11-08,AP_05,Lentitud,baixa,63.8,resolta
+INC216,2026-11-08,Router_01,Caiguda de servei,mitjana,46.4,resolta
+INC217,2026-11-09,Router_06,Error de configuració,mitjana,122.2,resolta
+INC218,2026-11-09,Router_09,Caiguda de servei,alta,,en curs
+INC219,2026-11-09,Switch_09,Lentitud,alta,442.5,resolta
+INC220,2026-11-10,Switch_12,Lentitud,mitjana,80.5,resolta
+INC221,2026-11-10,Switch_02,Lentitud,alta,362.0,resolta
+INC222,2026-11-11,Servidor_03,Caiguda de servei,alta,421.0,resolta
+INC223,2026-11-11,Router_05,Pèrdua de paquets,mitjana,149.3,resolta
+INC224,2026-11-11,Router_04,Lentitud,mitjana,78.3,resolta
+INC225,2026-11-12,Servidor_03,Pèrdua de paquets,baixa,81.0,resolta
+INC226,2026-11-12,AP_10,Pèrdua de paquets,mitjana,43.4,resolta
+INC227,2026-11-12,AP_04,Error de configuració,baixa,,en curs
+INC228,2026-11-13,Switch_09,Desconnexió,alta,212.1,resolta
+INC229,2026-11-13,AP_02,Desconnexió,baixa,86.0,resolta
+INC230,2026-11-13,Firewall_03,Desconnexió,alta,165.1,resolta
+INC231,2026-11-13,Switch_02,Caiguda de servei,alta,,en curs
+INC232,2026-11-14,AP_05,Desconnexió,mitjana,143.9,resolta
+INC233,2026-11-14,Router_01,Pèrdua de paquets,mitjana,,pendent
+INC234,2026-11-15,Switch_02,Lentitud,alta,403.8,resolta
+INC235,2026-11-15,Firewall_03,Caiguda de servei,alta,248.9,resolta
+INC236,2026-11-15,Switch_08,Desconnexió,alta,265.1,resolta
+INC237,2026-11-15,Router_01,Error de configuració,baixa,14.9,resolta
+INC238,2026-11-15,Servidor_06,Lentitud,baixa,82.4,resolta
+INC239,2026-11-16,Switch_07,Caiguda de servei,mitjana,128.4,resolta
+INC240,2026-11-16,AP_05,Pèrdua de paquets,mitjana,67.3,resolta
+INC241,2026-11-16,Switch_03,Desconnexió,alta,200.7,resolta
+INC242,2026-11-16,Switch_06,Desconnexió,mitjana,158.1,resolta
+INC243,2026-11-16,AP_05,Desconnexió,baixa,73.7,resolta
+INC244,2026-11-16,Firewall_01,Error de configuració,mitjana,86.8,resolta
+INC245,2026-11-16,Servidor_03,Caiguda de servei,baixa,20.4,resolta
+INC246,2026-11-17,Firewall_05,Desconnexió,mitjana,90.7,resolta
+INC247,2026-11-17,AP_11,Lentitud,baixa,43.8,resolta
+INC248,2026-11-17,Router_08,Desconnexió,baixa,50.5,resolta
+INC249,2026-11-17,Switch_15,Lentitud,alta,376.3,resolta
+INC250,2026-11-18,Switch_02,Desconnexió,mitjana,166.7,resolta
+INC251,2026-11-19,Switch_02,Error de configuració,baixa,,pendent
+INC252,2026-11-19,AP_07,Caiguda de servei,mitjana,137.1,resolta
+INC253,2026-11-19,AP_05,Caiguda de servei,alta,239.8,resolta
+INC254,2026-11-19,Switch_02,Lentitud,mitjana,,pendent
+INC255,2026-11-20,Firewall_02,Caiguda de servei,mitjana,157.9,resolta
+INC256,2026-11-21,Router_04,Pèrdua de paquets,baixa,20.0,resolta
+INC257,2026-11-21,Router_10,Lentitud,baixa,89.2,resolta
+INC258,2026-11-21,AP_05,Lentitud,mitjana,181.3,resolta
+INC259,2026-11-21,Servidor_03,Caiguda de servei,mitjana,173.1,resolta
+INC260,2026-11-21,Firewall_03,Pèrdua de paquets,baixa,35.0,resolta
+INC261,2026-11-21,Balancejador_01,Desconnexió,mitjana,111.9,resolta
+INC262,2026-11-21,Router_04,Error de configuració,baixa,39.4,resolta
+INC263,2026-11-21,Router_01,Error de configuració,baixa,,en curs
+INC264,2026-11-22,Switch_13,Pèrdua de paquets,baixa,54.0,resolta
+INC265,2026-11-22,Switch_09,Caiguda de servei,alta,434.7,resolta
+INC266,2026-11-22,Router_01,Caiguda de servei,baixa,22.3,resolta
+INC267,2026-11-22,AP_09,Pèrdua de paquets,mitjana,111.2,resolta
+INC268,2026-11-23,Switch_02,Error de configuració,mitjana,191.0,resolta
+INC269,2026-11-23,Switch_09,Lentitud,baixa,89.7,resolta
+INC270,2026-11-23,Switch_03,Desconnexió,baixa,52.4,resolta
+INC271,2026-11-24,Router_03,Lentitud,baixa,69.9,resolta
+INC272,2026-11-24,AP_11,Lentitud,mitjana,127.9,resolta
+INC273,2026-11-24,Servidor_08,Error de configuració,alta,287.3,resolta
+INC274,2026-11-24,AP_02,Error de configuració,mitjana,38.6,resolta
+INC275,2026-11-27,Switch_10,Desconnexió,baixa,48.5,resolta
+INC276,2026-11-28,Firewall_01,Caiguda de servei,alta,237.4,resolta
+INC277,2026-11-28,Switch_02,Lentitud,baixa,83.9,resolta
+INC278,2026-11-28,Servidor_04,Caiguda de servei,baixa,17.8,resolta
+INC279,2026-11-29,Firewall_01,Desconnexió,mitjana,,pendent
+INC280,2026-11-29,Switch_05,Caiguda de servei,baixa,65.5,resolta
+INC281,2026-11-30,AP_03,Pèrdua de paquets,baixa,37.3,resolta
+INC282,2026-12-01,Firewall_01,Desconnexió,baixa,66.0,resolta
+INC283,2026-12-01,Switch_07,Pèrdua de paquets,alta,204.5,resolta
+INC284,2026-12-02,Router_09,Caiguda de servei,alta,,en curs
+INC285,2026-12-03,AP_05,Pèrdua de paquets,baixa,41.1,resolta
+INC286,2026-12-03,Router_01,Desconnexió,baixa,74.4,resolta
+INC287,2026-12-03,AP_10,Error de configuració,baixa,14.4,resolta
+INC288,2026-12-03,Firewall_05,Caiguda de servei,baixa,35.5,resolta
+INC289,2026-12-03,Servidor_03,Pèrdua de paquets,mitjana,154.7,resolta
+INC290,2026-12-04,Servidor_03,Desconnexió,mitjana,48.3,resolta
+INC291,2026-12-04,Router_10,Desconnexió,baixa,60.3,resolta
+INC292,2026-12-04,Router_03,Lentitud,mitjana,45.8,resolta
+INC293,2026-12-04,Servidor_03,Caiguda de servei,alta,133.4,resolta
+INC294,2026-12-05,Firewall_03,Error de configuració,baixa,89.8,resolta
+INC295,2026-12-05,Firewall_01,Pèrdua de paquets,mitjana,79.0,resolta
+INC296,2026-12-05,Servidor_03,Desconnexió,baixa,,en curs
+INC297,2026-12-05,Balancejador_01,Error de configuració,mitjana,,en curs
+INC298,2026-12-05,AP_05,Error de configuració,mitjana,,en curs
+INC299,2026-12-06,Switch_02,Pèrdua de paquets,baixa,,pendent
+INC300,2026-12-06,Servidor_03,Lentitud,mitjana,,pendent
+INC301,2026-12-06,Firewall_01,Pèrdua de paquets,mitjana,162.3,resolta
+INC302,2026-12-06,Firewall_01,Error de configuració,mitjana,,en curs
+INC303,2026-12-07,Firewall_01,Error de configuració,baixa,61.2,resolta
+INC304,2026-12-08,Switch_03,Error de configuració,baixa,,en curs
+INC305,2026-12-08,Firewall_01,Lentitud,mitjana,,en curs
+INC306,2026-12-10,Firewall_01,Caiguda de servei,baixa,87.6,resolta
+INC307,2026-12-10,Switch_06,Error de configuració,alta,410.8,resolta
+INC308,2026-12-10,Switch_08,Lentitud,mitjana,191.8,resolta
+INC309,2026-12-10,Servidor_03,Desconnexió,baixa,,en curs
+INC310,2026-12-10,Switch_12,Error de configuració,baixa,,en curs
+INC311,2026-12-10,Switch_14,Lentitud,baixa,,en curs
+INC312,2026-12-10,Switch_11,Lentitud,baixa,,en curs
+INC313,2026-12-11,Switch_01,Lentitud,baixa,,en curs
+INC314,2026-12-11,Servidor_07,Desconnexió,mitjana,,pendent
+INC315,2026-12-12,Firewall_01,Desconnexió,mitjana,134.6,resolta
+INC316,2026-12-12,Servidor_07,Caiguda de servei,alta,,en curs
+INC317,2026-12-13,Switch_06,Desconnexió,baixa,,pendent
+INC318,2026-12-14,AP_02,Error de configuració,baixa,,en curs
+INC319,2026-12-14,AP_04,Lentitud,baixa,27.4,resolta
+INC320,2026-12-14,Router_06,Error de configuració,baixa,,pendent
