@@ -1,3 +1,5 @@
+from datetime import timedelta
+
 def calcular_estadistiques(incidencies):
     total_incidencies = len(incidencies)
 
@@ -38,9 +40,40 @@ def calcular_estadistiques(incidencies):
     }
 
 
-
 def calcular_recurrencies(incidencies, llindar, data_referencia, dies=30):
-    pass
+    data_inici = data_referencia - timedelta(days=dies)
+    per_equip = {}
+    recurrencies = {}
+
+    # Comptem les incidències per equip dins del període
+    for incidencia in incidencies:
+        if data_inici <= incidencia.data <= data_referencia:
+            equip = incidencia.equip
+            if equip not in per_equip:
+                per_equip[equip] = 1
+            else:
+                per_equip[equip] += 1
+
+    # Seleccionem els equips que arriben al llindar
+    for equip in per_equip:
+        if per_equip[equip] >= llindar:
+            recurrencies[equip] = per_equip[equip]
+
+    return recurrencies
+
 
 def calcular_prioritats(incidencies, data_referencia, dies=30):
-    pass
+    data_inici = data_referencia - timedelta(days=dies)
+    prioritats = {}
+
+    # Sumem les puntuacions de gravetat per equip
+    for incidencia in incidencies:
+        if data_inici <= incidencia.data <= data_referencia:
+            equip = incidencia.equip
+            if equip not in prioritats:
+                prioritats[equip] = incidencia.puntuacio()
+            else:
+                prioritats[equip] += incidencia.puntuacio()
+
+    # Ordenem els equips de major a menor puntuació
+    return sorted(prioritats.items(), key=lambda x: x[1], reverse=True)
