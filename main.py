@@ -35,6 +35,8 @@ def main():
 
         elif opcio == "3":
             print("Has seleccionat les incidències recurrents.")
+            llindar = int(input("Introdueix el llindar de recurrència (nombre mínim d'aparicions): "))
+            data_referencia = input("Introdueix la data de referència (AAAA-MM-DD): ")
             incidencies_recurrents = calcular_recurrencies(incidencies, llindar, data_referencia, dies=30)
             print("Incidències recurrents:")
             for incidencia in incidencies_recurrents:
@@ -42,6 +44,7 @@ def main():
 
         elif opcio == "4":
             print("Has seleccionat la classificació de prioritats.")
+            data_referencia = input("Introdueix la data de referència (AAAA-MM-DD): ")
             prioritats = calcular_prioritats(incidencies, data_referencia, dies=30)
             print("Classificació de prioritats:")
             for key, value in prioritats.items():
