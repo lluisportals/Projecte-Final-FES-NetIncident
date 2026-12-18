@@ -50,7 +50,7 @@ def main():
             data_referencia = datetime.strptime(data_text, "%Y-%m-%d").date()
             prioritats = calcular_prioritats(incidencies, data_referencia, dies=30)
             print("Classificació de prioritats:")
-            for equip, punts in prioritats.items():
+            for equip, punts in prioritats:
                 print(f"  {equip}: {punts} punts")
 
         elif opcio == "5":
