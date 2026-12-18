@@ -10,6 +10,8 @@ def main():
     print(" NETINCIDENT - GESTOR D'INCIDENCIES INFORMÀTIQUES")
     print("=================================================")
 
+    incidencies = []
+
     while True:   ##permet que el menu es repeteixi fins que l'usuari decideixi sortir
 
         print("\n--- MENU PRINCIPAL ---")
@@ -22,10 +24,15 @@ def main():
 
         opcio = input("\nSelecciona una opció: ")
 
+        if opcio in ["2", "3", "4", "5"] and not incidencies:
+            print("Primer has de carregar un fitxer CSV amb incidències vàlides.")
+            continue
+
         if opcio == "1":
             print("Has seleccionat importar incidències des d'un fitxer CSV.")
             fitxer = input("Ruta del fitxer CSV: ")
             incidencies = llegir_incidencies(fitxer)
+            print(f"Incidències carregades: {len(incidencies)}")
 
         elif opcio == "2":
             print("Has seleccionat les estadístiques generals.")
@@ -36,9 +43,20 @@ def main():
 
         elif opcio == "3":
             print("Has seleccionat les incidències recurrents.")
-            llindar = int(input("Introdueix el llindar de recurrència (nombre mínim d'aparicions): "))
+            try:
+                llindar = int(input("Introdueix el llindar de recurrència: "))
+                if llindar <= 0:
+                    print("El llindar ha de ser positiu.")
+                    continue
+            except ValueError:
+                print("Has d'introduir un nombre enter.")
+                continue
             data_text = input("Introdueix la data de referència (AAAA-MM-DD): ")
-            data_referencia = datetime.strptime(data_text, "%Y-%m-%d").date()
+            try:
+                data_referencia = datetime.strptime(data_text, "%Y-%m-%d").date()
+            except ValueError:
+                print("La data introduïda no és vàlida.")
+                continue
             incidencies_recurrents = calcular_recurrencies(incidencies, llindar, data_referencia, dies=30)
             print("Incidències recurrents:")
             for equip, nombre in incidencies_recurrents.items():
@@ -47,15 +65,34 @@ def main():
         elif opcio == "4":
             print("Has seleccionat la classificació de prioritats.")
             data_text = input("Introdueix la data de referència (AAAA-MM-DD): ")
-            data_referencia = datetime.strptime(data_text, "%Y-%m-%d").date()
+            try:
+                data_referencia = datetime.strptime(data_text, "%Y-%m-%d").date()
+            except ValueError:
+                print("La data introduïda no és vàlida.")
+                continue
             prioritats = calcular_prioritats(incidencies, data_referencia, dies=30)
             print("Classificació de prioritats:")
             for equip, punts in prioritats:
                 print(f"  {equip}: {punts} punts")
+        
 
         elif opcio == "5":
             print("Has seleccionat generar l'informe.")
-            informe = generar_informe(incidencies, llindar, data_referencia, dies=30)
+            try:
+                llindar = int(input("Introdueix el llindar de recurrència: "))
+                if llindar <= 0:
+                    print("El llindar ha de ser positiu.")
+                    continue
+            except ValueError:
+                print("Has d'introduir un nombre enter.")
+                continue
+            data_text = input("Introdueix la data de referència (AAAA-MM-DD): ")
+            try:
+                data_referencia = datetime.strptime(data_text, "%Y-%m-%d").date()
+            except ValueError:
+                print("La data introduïda no és vàlida.")
+                continue
+            generar_informe(incidencies, llindar, data_referencia, dies=30)
             print("Informe generat.")
 
         elif opcio == "0":
