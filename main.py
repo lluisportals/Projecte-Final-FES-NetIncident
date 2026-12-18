@@ -1,3 +1,8 @@
+from analisi import calcular_estadistiques, calcular_prioritats, calcular_recurrencies
+from dades import llegir_incidencies
+from informes import generar_informe
+
+
 def main():
 
     print("=================================================")
@@ -18,20 +23,34 @@ def main():
 
         if opcio == "1":
             print("Has seleccionat importar incidències des d'un fitxer CSV.")
-              fitxer = input("Ruta del fitxer CSV: ")
-              incidencies = llegir_incidencies(fitxer)
+            fitxer = input("Ruta del fitxer CSV: ")
+            incidencies = llegir_incidencies(fitxer)
 
         elif opcio == "2":
             print("Has seleccionat les estadístiques generals.")
+            estadistiques = calcular_estadistiques(incidencies)
+            print("Estadístiques generals:")
+            for key, value in estadistiques.items():
+                print(f"  {key}: {value}")
 
         elif opcio == "3":
             print("Has seleccionat les incidències recurrents.")
+            incidencies_recurrents = calcular_recurrencies(incidencies, llindar, data_referencia, dies=30)
+            print("Incidències recurrents:")
+            for incidencia in incidencies_recurrents:
+                print(f"  - {incidencia}")
 
         elif opcio == "4":
             print("Has seleccionat la classificació de prioritats.")
+            prioritats = calcular_prioritats(incidencies, data_referencia, dies=30)
+            print("Classificació de prioritats:")
+            for key, value in prioritats.items():
+                print(f"  {key}: {value}")
 
         elif opcio == "5":
             print("Has seleccionat generar l'informe.")
+            informe = generar_informe(incidencies, llindar, data_referencia, dies=30)
+            print("Informe generat.")
 
         elif opcio == "0":
             print("Sortint del programa...")
