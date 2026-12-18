@@ -1,6 +1,7 @@
 from analisi import calcular_estadistiques, calcular_prioritats, calcular_recurrencies
 from dades import llegir_incidencies
 from informes import generar_informe
+from datetime import datetime
 
 
 def main():
@@ -30,25 +31,27 @@ def main():
             print("Has seleccionat les estadístiques generals.")
             estadistiques = calcular_estadistiques(incidencies)
             print("Estadístiques generals:")
-            for key, value in estadistiques.items():
-                print(f"  {key}: {value}")
+            for clau, valor in estadistiques.items():
+                print(f"  {clau}: {valor}")
 
         elif opcio == "3":
             print("Has seleccionat les incidències recurrents.")
             llindar = int(input("Introdueix el llindar de recurrència (nombre mínim d'aparicions): "))
-            data_referencia = input("Introdueix la data de referència (AAAA-MM-DD): ")
+            data_text = input("Introdueix la data de referència (AAAA-MM-DD): ")
+            data_referencia = datetime.strptime(data_text, "%Y-%m-%d").date()
             incidencies_recurrents = calcular_recurrencies(incidencies, llindar, data_referencia, dies=30)
             print("Incidències recurrents:")
-            for incidencia in incidencies_recurrents:
-                print(f"  - {incidencia}")
+            for equip, nombre in incidencies_recurrents.items():
+                print(f"  {equip}: {nombre} incidències")
 
         elif opcio == "4":
             print("Has seleccionat la classificació de prioritats.")
-            data_referencia = input("Introdueix la data de referència (AAAA-MM-DD): ")
+            data_text = input("Introdueix la data de referència (AAAA-MM-DD): ")
+            data_referencia = datetime.strptime(data_text, "%Y-%m-%d").date()
             prioritats = calcular_prioritats(incidencies, data_referencia, dies=30)
             print("Classificació de prioritats:")
-            for key, value in prioritats.items():
-                print(f"  {key}: {value}")
+            for equip, punts in prioritats.items():
+                print(f"  {equip}: {punts} punts")
 
         elif opcio == "5":
             print("Has seleccionat generar l'informe.")
