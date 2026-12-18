@@ -30,7 +30,7 @@ def validar_fila(fila):
     if fila["estat"] not in ESTATS_VALIDS:
         errors.append(f"Estat no vàlid: '{fila['estat']}'")
 
-    # La durada pot estar buida, però si hi ha alguna cosa ha de ser un número
+    # La durada pot estar buida, però si hi ha alguna cosa ha de ser un número, si no, no continua.
     durada = (fila["durada"] or "").strip()
     if durada != "":
         try:
@@ -52,7 +52,6 @@ def llegir_incidencies(fitxer):
                 print(f"Les columnes del CSV han de ser: {COLUMNES}")
                 return incidencies
 
-            # La fila 1 és la capçalera, així que les dades comencen a la 2
             for num_fila, fila in enumerate(lector, start=2):
                 errors = validar_fila(fila)
 
